@@ -9,8 +9,9 @@
       font-family: Arial, sans-serif;
       display: flex;
       justify-content: center;
-      align-items: center;
+      align-items: flex-start;
       min-height: 100vh;
+      overflow-y: auto;
       margin: 0;
       background-color: #f0f4f8;
       color: #333;
@@ -18,6 +19,13 @@
     main {
       text-align: center;
       padding: 2rem;
+      max-width: 800px;
+    }
+    .hero-image {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin: 1.5rem 0;
     }
     h1 {
       font-size: 2.5rem;
@@ -31,8 +39,20 @@
 </head>
 <body>
   <main>
+    <img
+      class="hero-image"
+      src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80"
+      alt="Sunlit mountain landscape under a blue sky"
+      loading="lazy"
+    />
     <h1>Welcome to test-repo-1</h1>
     <p>A basic static web page.</p>
+    <img
+      class="hero-image"
+      src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=80"
+      alt="Calm forest trail surrounded by tall green trees"
+      loading="lazy"
+    />
   </main>
 </body>
 </html>
